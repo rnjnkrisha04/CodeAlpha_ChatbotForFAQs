@@ -1,0 +1,22 @@
+[
+  {
+    "question": "What is CodeAlpha?",
+    "answer": "CodeAlpha is an internship platform that provides hands-on practical tasks for students to build real-world AI and developer skills."
+  },
+  {
+    "question": "How do I submit my completed internship tasks?",
+    "answer": "You need to upload your source code to GitHub in the specified repository name, post a video demo on LinkedIn tagging @CodeAlpha, and submit the link through the official Google Form provided in your WhatsApp group."
+  },
+  {
+    "question": "When will I receive my internship completion certificate?",
+    "answer": "Certificates are issued after the internship duration ends and all submitted tasks have been reviewed and verified."
+  },
+  {
+    "question": "What are the perks of completing the internship?",
+    "answer": "Perks include an Offer Letter, a QR-verified Completion Certificate, a Unique ID Certificate, a Letter of Recommendation (LOR) based on performance, and placement support."
+  },
+  {
+    "question": "How many tasks do I need to complete?",
+    "answer": "You must complete 2 or 3 out of the assigned 4 tasks in your domain to be eligible for a completion certificate."
+  }
+]
